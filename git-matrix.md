@@ -6,7 +6,7 @@ The current version of git on matrix is older and github has invalidated weaker 
 Here are the steps you will need to do:
 
 1. setup your ssh keys (https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
-    make sure you are in "linux" instructions by clicking at the top of that page
+    make sure you are in "linux" instructions by clicking at the top of that page.  Perform all instructions on matrix not your local computer
 2. At this point, you can use ssh protocol for remotes on matrix.  What this means is that if you clone a new repo, you should make sure that it is using ssh and not https.
 3. To see what protocol your remote is setup with use the following command:
 ```git remote -v```
