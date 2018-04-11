@@ -9,9 +9,9 @@ Here are the steps you will need to do:
     make sure you are in "linux" instructions by clicking at the top of that page.  Perform all instructions on matrix not your local computer
 2. At this point, you can use ssh protocol for remotes on matrix.  What this means is that if you clone a new repo, you should make sure that it is using ssh and not https.
 3. To see what protocol your remote is setup with use the following command:
-   ```git remote -v```
-   * if you see something like: ```origin	git@github.com...``` then it means you are using ssh
-   * if you see something like: ```origin	https://github.com...``` then it means you are using https
+   * ```git remote -v```
+      * if you see something like: ```origin	git@github.com...``` then it means you are using ssh
+      * if you see something like: ```origin	https://github.com...``` then it means you are using https
 4. If your remote is setup to use https and not ssh, you can easily change it without affecting any of your files.  All you are doing is changing the shortcut to refer to something else.  This is what you will do:
    ```
     git remote remove origin
