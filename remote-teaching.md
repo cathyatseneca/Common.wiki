@@ -1,7 +1,7 @@
 ## Meeting tool comparison chart
 
 | | Zoom | Google Hangouts | Big Blue Button | Microsoft Teams |
-|---|---|---|---|
+|---|---|---|---|---|
 | Requires Installation of Client for Presenter |   Yes  | No (html 5 browser) | No (html 5 browser) | ? | 
 | Requires Presenter (teacher) to create account | Yes | requires google account | No, seneca system integrated |? |
 | Requires Installation of Client for Attendee | Yes | No (html 5 browser) | No (html 5 browser) | ? |
