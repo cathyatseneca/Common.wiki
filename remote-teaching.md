@@ -1,4 +1,4 @@
-Meeting tool comparison chart
+## Meeting tool comparison chart
 
 | | Zoom | Google Hangouts | Big Blue Button |
 |---|---|---|---|
@@ -8,4 +8,10 @@ Meeting tool comparison chart
 | Requires Attendee to create an account | No | requires google account | No, seneca system integrated|
 | Maximum number of people in a video presentation | 100 | 25 | ? |
 | Maximum presentation length with "free" tier | 40 min | no limit | no limit? |
+| Ability for students to record presentation | ? | ? | ?|
+| Ability for presenter to record presentation | ? | ? | ? | 
+| Ability to form "breakout" groups with attendees (separate rooms for small groups with attendees) | Yes | No| ? |
 
+## Presenter View
+
+## Audience View
