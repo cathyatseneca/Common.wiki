@@ -9,9 +9,9 @@
 | Maximum number of people in a video presentation | 100 | 25 | ? | ? |? | ? |
 | Maximum presentation length with "free" tier | 40 min | no limit | no limit? |? |? | ? |
 | Ability for students to record presentation | ? | ? | ?|? |? | ? |
-| Ability for presenter to record presentation | ? | ? | ? | ? |? | ? |
-| Ability to form "breakout" groups with attendees (separate rooms for small groups with attendees) | Yes | No| ? |? |? | ?|
-| Polling | ? | ? | Yes | ? | ? |? |
+| Ability for presenter to record presentation | Yes | ? | Yes | ? |? | ? |
+| Ability to form breakout rooms (small meeting groups that presenter can join) | Yes | No| ? |? |? | ?|
+| Polling | Yes but needs to be licensed (not free tier) | ? | Yes | ? | ? |? |
 
 ## Presenter View
 
