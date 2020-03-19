@@ -10,7 +10,7 @@
 | Maximum presentation length with "free" tier | 40 min | no limit | no limit? |? |? | ? |
 | Ability for students to record presentation | ? | ? | ?|? |? | ? |
 | Ability for presenter to record presentation | Yes | ? | Yes | ? |? | ? |
-| Ability to form breakout rooms (small meeting groups that presenter can join) | Yes | No| ? |? |? | ?|
+| Ability to form breakout rooms (small meeting groups that presenter can join) | Yes | No| Yes |? |? | ?|
 | Polling | Yes but needs to be licensed (not free tier) | ? | Yes | ? | ? |? |
 
 ## Presenter View
