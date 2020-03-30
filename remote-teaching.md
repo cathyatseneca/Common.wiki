@@ -14,6 +14,7 @@
 | Polling | Yes but needs to be licensed (not free tier) | ? | Yes | ? |
 | Doodling | Yes | ? | Yes but over a presentation only it seems... not on a screenshare| ? |
 
+
 ## Presenter View
 
 ## Audience View
