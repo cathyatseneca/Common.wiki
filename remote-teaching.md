@@ -13,7 +13,7 @@
 | Ability to form breakout rooms (small meeting groups that presenter can join) | Yes | No| Yes |? |
 | Polling | Yes but needs to be licensed (not free tier) | ? | Yes | ? |
 | Doodling | Yes | ? | Yes but over a presentation only it seems... not on a screenshare| ? |
-| Special notes| Serious Privacy and security issues.  [This article has details](https://www.tomsguide.com/news/zoom-security-privacy-woes)  | | | Recordings are automatically placed into MS Stream (think private youtube).  Access is restricted so might be useful if you are worried about capturing private info (like names, student faces etc.).  I've set my access to only be for those on my team |
+| Special notes| Serious Privacy and security issues.  [This article has details](https://www.tomsguide.com/news/zoom-security-privacy-woes)  | | | Recordings are automatically placed into MS Stream (think private youtube).  It means that video quality can be controlled by viewer for.  Access is restricted so might be useful if you are worried about capturing private info (like names, student faces etc.).  I've set my access to only be for those on my team |
 
 
 ## Presenter View
