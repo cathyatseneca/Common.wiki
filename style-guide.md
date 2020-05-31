@@ -11,14 +11,16 @@ Proper documentation is about quality not quantity. Documenting every line of co
 
 * DO state intentions
 ```c++
-	int fib(int n);		//this function accepts an integer and calculate's the n'th fibonacci value
-	                        //in the fibonacci sequence.  it returns this number.
+        //this function accepts an integer and calculate's the n'th fibonacci value
+	//in the fibonacci sequence.  it returns this number.
+	int fib(int n);		
 ```
 * DO state things that go beyond names (like units):
 ```c++
 	double height;  //the height of the triangle in cm
 ```
 * DO state for each function what it accepts, what it returns and what it does (at a high level), special cases, etc.
+
 ```c++
 //this function inserts a new node with data into the list before the node referred to by loc.
 //function returns iterator to the newly inserted node.  
@@ -61,6 +63,7 @@ void function (....){
 	}
 }
 ```
+
 * Use meaning variable names:
   * don't use single letter variable names except for something like a loop counter.
   * don't use the variable name ***flag***.  This is as meaningless as x.  especially bad if you have flag1, flag2, etc.
