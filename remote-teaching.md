@@ -1,19 +1,19 @@
 ## Meeting tool comparison chart
 
-| | Zoom | Google Hangouts | Big Blue Button | Microsoft Teams |
+| | Zoom  | Big Blue Button | Microsoft Teams |
 |---|---|---|---|---|
-| Requires Installation of Client for Presenter |   Yes  | No (html 5 browser) | No (html 5 browser) | Available but don't need if using chrome or new Edge |
-| Requires Presenter (teacher) to create account | Yes | requires google account | No, seneca system integrated | No, seneca system integrated |
-| Requires Installation of Client for Attendee | Yes | No (html 5 browser) | No (html 5 browser) | Available but don't need if using chrome or new Edge |
-| Requires Attendee to create an account | No | requires google account | No, seneca system integrated|No, seneca system integrated |
-| Maximum number of people in a video presentation | 100 | 25 | ? | ? |
-| Maximum presentation length with "free" tier | 40 min | no limit | N/A | N/A |
-| Ability for students to record presentation | Yes | ? | ? | Only one person can record though... so if a student starts it, teacher can't.  Note that the access to vid is controlled by the team admin so teachers can delete the video recorded by student that was uploaded to stream |
-| Ability for presenter to record presentation | Yes | ? | Yes | Yes, only one can record, if someone else starts they need to stop |
+| Requires Installation of Client for Presenter |   Yes   | No (html 5 browser) | Available but don't need if using chrome or new Edge |
+| Requires Presenter (teacher) to create account | Yes | No, seneca system integrated | No, seneca system integrated |
+| Requires Installation of Client for Attendee | Yes  | No (html 5 browser) | Available but don't need if using chrome or new Edge |
+| Requires Attendee to create an account | No | No, seneca system integrated|No, seneca system integrated |
+| Maximum number of people in a video presentation | 100  | ? | ? |
+| Maximum presentation length with "free" tier | 40 min  | N/A | N/A |
+| Ability for students to record presentation | Yes | ? | Only one person can record though... so if a student starts it, teacher can't.  Note that the access to vid is controlled by the team admin so teachers can delete the video recorded by student that was uploaded to stream |
+| Ability for presenter to record presentation | Yes  | Yes | Yes, only one can record, if someone else starts they need to stop |
 | Ability to form breakout rooms (small meeting groups that presenter can join) | Yes | No| Yes |? |
-| Polling | Yes but needs to be licensed (not free tier) | ? | Yes | ? |
-| Doodling | Yes | ? | Yes but over a presentation only it seems... not on a screenshare| ? |
-| Special notes| Serious Privacy and security issues.  [This article has details](https://www.tomsguide.com/news/zoom-security-privacy-woes)  | | | Recordings are automatically placed into MS Stream (think private youtube).  It means that video quality can be controlled by viewer for.  Access is restricted so might be useful if you are worried about capturing private info (like names, student faces etc.).  I've set my access to only be for those on my team |
+| Polling | Yes but needs to be licensed (not free tier)  | Yes | ? |
+| Doodling | Yes  | Yes but over a presentation only it seems... not on a screenshare| ? |
+| Special notes| Serious Privacy and security issues.  [This article has details](https://www.tomsguide.com/news/zoom-security-privacy-woes)  | | Recordings are automatically placed into MS Stream (think private youtube).  It means that video quality can be controlled by viewer for.  Access is restricted so might be useful if you are worried about capturing private info (like names, student faces etc.).  I've set my access to only be for those on my team |
 
 
 ## Presenter View
