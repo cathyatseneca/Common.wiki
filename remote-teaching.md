@@ -1,7 +1,7 @@
 ## Meeting tool comparison chart
 
 | | Zoom  | Big Blue Button | Microsoft Teams |
-|---|---|---|---|---|
+|---|---|---|---|
 | Requires Installation of Client for Presenter |   Yes   | No (html 5 browser) | Available but don't need if using chrome or new Edge |
 | Requires Presenter (teacher) to create account | Yes | No, seneca system integrated | No, seneca system integrated |
 | Requires Installation of Client for Attendee | Yes  | No (html 5 browser) | Available but don't need if using chrome or new Edge |
