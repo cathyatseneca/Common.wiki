@@ -131,7 +131,7 @@ The difference between display and print are as follows.  print will print the r
 
 display will try to display the result of the <expression> each time your program stops.
 
-### step
+### Step
 
 If you wish to execute the next instruction, use step.  Please note that step isn't per line.  For example suppose you have the following:
 
@@ -175,6 +175,9 @@ down
 ```
 allows you to move down the call stack toward where the program is stopped.
 
-### Steps to finding a crash
+### Find the line causing a Segmentation Fault
 
-If your program is crashing(segmentation fault), gdb allows you to easily find out where. Compile your program as described, and start it running.  You don't even need to set up breakpoints for this.  When your program crashes, you can use the ***where*** command to see where it crashed, and look at the variables involved.  
+
+If your program is crashing(segmentation fault), gdb allows you to easily find out where. Compile your program as described, and start it running.  You don't even need to set up breakpoints for this.  When your program crashes, you can use the ***where*** command to see where it crashed, and look at the variables involved.  If your crash is in a library function, use the up command to move up the call stack to point of function call.
+
+
