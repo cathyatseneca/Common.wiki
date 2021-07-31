@@ -99,7 +99,7 @@ for(...)
 ```
 Which one do you use?  There are languages where there is actually syntactic reasons for one over another. However, for this course do whichever you like.  Most important thing is that it isn't different for every block of code... pick one and stick with it.
 
-### variable names
+### Variable Names
 
 Variable names need consistent styling. whatever you decide is fine, but you need to be consistent.
 
@@ -108,10 +108,10 @@ Variable names need consistent styling. whatever you decide is fine, but you nee
 
 Pick one a styling, and stick with it throughout the program
 
-### tabs and spacing
+### Tabs and Spacing
 
 * tab size: 2, 4 or 8?  pick one... don't change it halfway through program
-* tabs vs spaces: pick one, stick with it.  No matter what, make sure its correct and consistent.
+* tabs vs spaces: pick one, stick with it.  No matter what, make sure its correct and consistent.  
 
 
 
