@@ -97,12 +97,14 @@ for(...)
 ...
 }
 ```
-Which one do you use?  There are languages where there is actually syntactic reasons for one over another. However, for this course do whichever you like.  HOWEVER, it shouldn't be different for every block of code... pick one and stick with it.
+Which one do you use?  There are languages where there is actually syntactic reasons for one over another. However, for this course do whichever you like.  Most important thing is that it isn't different for every block of code... pick one and stick with it.
 
 ### variable names
 
+Variable names need consistent styling. whatever you decide is fine, but you need to be consistent.
+
 * variable name coventions:  camelCase or use_underscores?
-* extra chars for data members:   ```_datamember``` or ``` datamember_ ``` or ``` datamember```?
+* extra chars for data members:   ```_datamember``` or ``` datamember_ ``` or ``` datamember``` or ```mdatamember```?
 
 Pick one a styling, and stick with it throughout the program
 
