@@ -102,7 +102,7 @@ Which one do you use?  There are languages where there is actually syntactic rea
 ### variable names
 
 * variable name coventions:  camelCase or use_underscores?
-* extra chars for data members:   _datamember or datamember_ or datamember?
+* extra chars for data members:   ```_datamember``` or ``` datamember_ ``` or ``` datamember```?
 
 Pick one a styling, and stick with it throughout the program
 
