@@ -37,7 +37,7 @@ iterator insert(iterator loc, const T& data);
 	 int fib(int n);          //fib is a function, it accepts an integer
 ```
 
-* Don't write line by line comments that mirrors the code... documentation is about intention... why are you doing something not what you are doing.  The what should be obvious from the code.  The intention is not always obvious.
+* Don't write line by line comments that mirrors the code... documentation is about intention. You want to state why are you doing something instead of what you are doing.  The what should be obvious from the code.  The intention is not always obvious and needs documentation.
 ```c++
 	for(int i=0;i<10;i++){     //this is a for loop, it runs 10 times
 		x = x+1;           //add 1 to x
@@ -64,18 +64,26 @@ void function (....){
 }
 ```
 
-* Use meaning variable names:
+* Use meaningful variable names:
   * don't use single letter variable names except for something like a loop counter.
   * don't use the variable name ***flag***.  This is as meaningless as x.  especially bad if you have flag1, flag2, etc.
 
-* Camel case variable names is preferred
+* Camel case variable names is preferred (unless you are coding in python)
 	(lower case first letter, and lower case in general, upper case first letter of each word other than first)
-
-
 ```c++
-	int thisIsAVariable;
-	char theName;
+	int thisIsAVariable = 0;
+	char theName = 'a';
 ```
+* If coding in python, use snake_case
+
+```python
+this_is_a_variable = 0
+the_name = "a"
+```
+
+
+
+
 * As much as possible, declare only one variable per line.  Only exception is if two variables are closely related.
 
 ## Consistency is key to good styling
@@ -103,7 +111,7 @@ Which one do you use?  There are languages where there is actually syntactic rea
 
 Variable names need consistent styling. whatever you decide is fine, but you need to be consistent.
 
-* variable name coventions:  camelCase or use_underscores?
+* variable name conventions:  camelCase or snake_case?
 * extra chars for data members:   ```_datamember``` or ``` datamember_ ``` or ``` datamember``` or ```mdatamember```?
 
 Pick one a styling, and stick with it throughout the program
